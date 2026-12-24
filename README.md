@@ -18,3 +18,9 @@ cmake -B build -DCMAKE_PREFIX_PATH=~/Qt/6.x/gcc_64
 
 
 cmake --build build -j
+
+
+<!-- Executar -->
+cmake -B build -DCMAKE_PREFIX_PATH=~/Qt/6.x/gcc_64
+cmake --build build -j
+./build/OCRDemo ~/Pictures/Screenshots/teste-testo.png
